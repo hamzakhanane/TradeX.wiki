@@ -35,6 +35,7 @@ Users will have an option to render graphs of specific times, (24hr, 1wk, 1mon, 
 Users will be able to buy that stock and add it to their portfolio.  
 
 
+
 ### 5. WatchList (08/07/2019, 1 day)
 Every User will have a watch list.  
 
