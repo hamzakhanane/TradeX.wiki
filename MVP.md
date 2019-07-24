@@ -1,8 +1,3 @@
-Welcome to the TradeX wiki!
-
-
-## StockX, a Robinhood clone, is a popular application for users to buy/sell stocks all commission-free. Users can maintain a portfolio and can buy/sell stocks any time within their buying power.
-
 ## **MVP LIST**
 
 ### 1. Hosting on Heroku
