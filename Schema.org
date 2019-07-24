@@ -1,0 +1,64 @@
+** Users
+| Column-name    | data-type | details              |
+|----------------|-----------|----------------------|
+| id             | integer   | not null,primary_key |
+| username       | string    | not null, unique     |
+| first_name     | string    | not null             |
+| last_name      | string    | not null             |
+| pasword_digest | string    | not null, unique     |
+| session_token  | string    | not null, unique     |
+| timestamps     | timestamp |                      |
+| email          | string    | not null, unique     |
+| buying-pwr     | integer   |  not null            | . .
+index on username,password_digest and session_token . .
+
+** Stocks
+
+| Column-name       | data-type | details          |
+|-------------------|-----------|------------------|
+| id                | integer   | primary-key      |
+| company-name      | string    | not null, unique |
+| acronym           | string    | not null, unique |
+| ticker-price      | float     | not null         |
+| ticker-percentage | float     | not null         |
+| current-price     | float     | not null         |
+| timestamps        |timestamps |                  |
+| num_stocks        |integer    |not null          |
+
+**Watch-List
+
+| Column-name | data-type  | details                                   |
+|-------------|------------|-------------------------------------------|
+| id          | integer    | primary-key                               |
+| user-id     | integer    | foreign-key, belongs to a stock, not_null |
+| stock-id    | integer    | foreign-key, belongs to a stock, not_null |
+| timestamps  | timestamps |                                           |
+
+index on user-id and stock-id
+
+**Portfolio
+| Column-name | data-type  | details                                   |
+|-------------|------------|-------------------------------------------|
+| id          | integer    | primary-key                               |
+| user-id     | integer    | foreign-key, belongs to a stock, not_null |
+| stock-id    | integer    | foreign-key, belongs to a stock, not_null |
+| timestamps  | timestamps |                                           |
+
+index on user-id and stock-id
+
+**Transactions
+| Column-name | data-type  | details                                   |
+|-------------|------------|-------------------------------------------|
+| id          | integer    | primary-key                               |
+| user-id     | integer    | foreign-key, belongs to a stock, not_null |
+| stock-id    | integer    | foreign-key, belongs to a stock, not_null |
+| timestamps  | timestamps |                                           |
+
+index on user-id and stock-id
+
+
+
+
+
+
+
