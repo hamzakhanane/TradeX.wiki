@@ -25,7 +25,7 @@ index on username,password_digest and session_token . .
 | timestamps        |timestamps |                  |
 | num_stocks        |integer    |not null          |
 
-**Watch-List
+** Watch-List
 
 | Column-name | data-type  | details                                   |
 |-------------|------------|-------------------------------------------|
@@ -36,7 +36,7 @@ index on username,password_digest and session_token . .
 
 index on user-id and stock-id
 
-**Portfolio
+** Portfolio
 | Column-name | data-type  | details                                   |
 |-------------|------------|-------------------------------------------|
 | id          | integer    | primary-key                               |
@@ -46,7 +46,7 @@ index on user-id and stock-id
 
 index on user-id and stock-id
 
-**Transactions
+** Transactions
 | Column-name | data-type  | details                                   |
 |-------------|------------|-------------------------------------------|
 | id          | integer    | primary-key                               |
