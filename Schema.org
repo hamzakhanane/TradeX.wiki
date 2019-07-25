@@ -23,7 +23,6 @@ index on username,password_digest and session_token . .
 | ticker-percentage | float     | not null         |
 | current-price     | float     | not null         |
 | timestamps        |timestamps |                  |
-| num_stocks        |integer    |not null          |
 
 ** Watch-List
 
@@ -42,6 +41,7 @@ index on user-id and stock-id
 | id          | integer    | primary-key                               |
 | user-id     | integer    | foreign-key, belongs to a stock, not_null |
 | stock-id    | integer    | foreign-key, belongs to a stock, not_null |
+| num_stocks        |integer    |not null          |
 | timestamps  | timestamps |                                           |
 
 index on user-id and stock-id
