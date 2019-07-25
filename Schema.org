@@ -41,7 +41,8 @@ index on user-id and stock-id
 | id          | integer    | primary-key                               |
 | user-id     | integer    | foreign-key, belongs to a stock, not_null |
 | stock-id    | integer    | foreign-key, belongs to a stock, not_null |
-| num_stocks        |integer    |not null          |
+| num_stocks  |integer     |not null                                   |
+| total_value |float       |not null                                   |
 | timestamps  | timestamps |                                           |
 
 index on user-id and stock-id
