@@ -22,58 +22,61 @@
     stocks: {
       20: {
         id: 20,
-        company: "UBER,
-        acrynom: "UBER"
-        
-        authoredChirpIds: [1, 3],        
+        company: "UBER",
+        acrynom: "UBER",
+        current_price: 24.32,
+        ticker_price : 2.1,
+        ticker_percentage: 1.876  ,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+       31: {
+        id: 31,
+        company: "Apple",
+        acrynom: "AAPL",
+        current_price: 108.32,
+        ticker_price : 1.89,
+        ticker_percentage: 0.92 , 
+      },
     },
     Potfolio: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+      2: {
+        id: 2,
+        user_id: 1
+        stock_id: 14 ,
+        total-value: 1897.98,
+        num_stocks: 98,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+       3: {
+        id: 3,
+        user_id: 1
+        stock_id: 77,
+        total-value: 1897.98,
+        num_stocks: 75,
+      },     
     }
     Watchlists: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        id: 10,
+        user_id: 11,
+        stock_id: 98,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+       11: {
+        id: 11,
+        user_id: 14,
+        stock_id: 43,
       },
     }
    Transactions: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        id: 10,
+        stock_id: 32,
+        user_id: 1,
+        total_price: 143.29
       },
       11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+        id:11
+        stock_id: 34
+        user_id: 21
+        total_price: 87.65
       },
     }
   },
