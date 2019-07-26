@@ -1,0 +1,28 @@
+Root
+   App
+     NavBar
+    (main component goes here)
+     Footer
+
+/
+    Splash
+/login
+    SessionForm
+/signup
+    SessionForm
+
+/users/:userId
+    latest transactions/graph
+    sidebar with watch list stocks
+    portfolio value
+    buying power
+    newsfeed
+
+/stocks/:stockid
+    stock graphs
+    current price
+    form to buy/sell stocks
+    newsfeed about the company
+
+   
+    
