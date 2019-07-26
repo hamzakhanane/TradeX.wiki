@@ -11,7 +11,7 @@ POST /api/users - sign up
 ### session
 POST  /api/session/id - log in returns user information same as users/id
 
-DELETE /api/session - log out 
+DELETE /api/session/id - log out 
 
 ### stocks
 
