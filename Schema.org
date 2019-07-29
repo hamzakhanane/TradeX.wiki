@@ -38,6 +38,7 @@ index on user-id and stock-id
 | user-id     | integer    | foreign-key, belongs to a stock, not_null |
 | stock-id    | integer    | foreign-key, belongs to a stock, not_null |
 | num_stocks  |integer     |not null                                   |
+| current_val |float       |not null                                   |
 | timestamps  | timestamps |                                           |
 
 index on user-id and stock-id
