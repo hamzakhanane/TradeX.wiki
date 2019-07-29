@@ -37,7 +37,7 @@
         ticker_percentage: 0.92 , 
       },
     },
-    Potfolio: {
+    potfolio: {
       2: {
         id: 2,
         user_id: 1
@@ -53,7 +53,7 @@
         num_stocks: 75,
       },     
     }
-    Watchlists: {
+    watchlists: {
       10: {
         id: 10,
         user_id: 11,
@@ -65,7 +65,7 @@
         stock_id: 43,
       },
     }
-   Transactions: {
+   transactions: {
       10: {
         id: 10,
         stock_id: 32,
