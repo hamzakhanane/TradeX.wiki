@@ -16,6 +16,7 @@ DELETE /api/session/id - log out
 ### stocks
 
 GET  /api/stocks/:id - shows information about the stock, news
+GET /api/stocks - index for the all the stocks
 
 ### transactions
 POST /api/user/:user_id/transactions - shows all the transactions made by the user
