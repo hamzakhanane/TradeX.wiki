@@ -2,13 +2,11 @@
 | Column-name    | data-type | details              |
 |----------------|-----------|----------------------|
 | id             | integer   | not null,primary_key |
-| username       | string    | not null, unique     |
 | first_name     | string    | not null             |
 | last_name      | string    | not null             |
 | pasword_digest | string    | not null, unique     |
 | session_token  | string    | not null, unique     |
 | timestamps     | timestamp |                      |
-| email          | string    | not null, unique     |
 | buying-pwr     | integer   |  not null            | . .
 index on username,password_digest and session_token . .
 
@@ -17,11 +15,9 @@ index on username,password_digest and session_token . .
 | Column-name       | data-type | details          |
 |-------------------|-----------|------------------|
 | id                | integer   | primary-key      |
-| company-name      | string    | not null, unique |
-| acronym           | string    | not null, unique |
-| ticker-price      | float     | not null         |
-| ticker-percentage | float     | not null         |
-| current-price     | float     | not null         |
+| company_name      | string    | not null, unique |
+| ticker            | float     | not null         |
+| current_price     | float     | not null         |
 | timestamps        |timestamps |                  |
 
 ** Watch-List
@@ -29,8 +25,8 @@ index on username,password_digest and session_token . .
 | Column-name | data-type  | details                                   |
 |-------------|------------|-------------------------------------------|
 | id          | integer    | primary-key                               |
-| user-id     | integer    | foreign-key, belongs to a stock, not_null |
-| stock-id    | integer    | foreign-key, belongs to a stock, not_null |
+| user_id     | integer    | foreign-key, belongs to a stock, not_null |
+| stock_id    | integer    | foreign-key, belongs to a stock, not_null |
 | timestamps  | timestamps |                                           |
 
 index on user-id and stock-id
@@ -42,11 +38,12 @@ index on user-id and stock-id
 | user-id     | integer    | foreign-key, belongs to a stock, not_null |
 | stock-id    | integer    | foreign-key, belongs to a stock, not_null |
 | num_stocks  |integer     |not null                                   |
-| total_value |float       |not null                                   |
 | timestamps  | timestamps |                                           |
 
 index on user-id and stock-id
 
+
+**Bonus
 ** Transactions
 | Column-name | data-type  | details                                   |
 |-------------|------------|-------------------------------------------|
